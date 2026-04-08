@@ -1,0 +1,6 @@
+[
+  { "id": "WH", "name": "Warehouse" },
+  { "id": "A", "name": "Stop A" },
+  { "id": "B", "name": "Stop B" },
+  { "id": "C", "name": "Stop C" }
+]

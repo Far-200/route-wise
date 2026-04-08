@@ -1,0 +1,6 @@
+[
+  { "from": "WH", "to": "A", "distance": 4 },
+  { "from": "WH", "to": "B", "distance": 6 },
+  { "from": "A", "to": "C", "distance": 5 },
+  { "from": "B", "to": "C", "distance": 3 }
+]
